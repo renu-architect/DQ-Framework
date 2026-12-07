@@ -1,0 +1,100 @@
+{
+  "data_quality_report": {
+    "validators": [
+      {
+        "validator": "missing_values",
+        "status": "failed",
+        "total_count": 9,
+        "details": {
+          "email": {
+            "count": 4,
+            "rows": [
+              2,
+              10,
+              13,
+              16
+            ]
+          },
+          "phone": {
+            "count": 2,
+            "rows": [
+              3,
+              17
+            ]
+          },
+          "city": {
+            "count": 2,
+            "rows": [
+              6,
+              14
+            ]
+          },
+          "age": {
+            "count": 1,
+            "rows": [
+              13
+            ]
+          }
+        }
+      },
+      {
+        "validator": "duplicates",
+        "status": "passed",
+        "total_count": 0,
+        "details": {
+          "duplicate_row_indices": []
+        }
+      },
+      {
+        "validator": "email_validator",
+        "status": "failed",
+        "total_count": 7,
+        "details": {
+          "invalid_emails": [
+            {
+              "row": 2,
+              "value": null,
+              "reason": "missing"
+            },
+            {
+              "row": 4,
+              "value": "eve@invalid-email",
+              "reason": "invalid_format"
+            },
+            {
+              "row": 10,
+              "value": null,
+              "reason": "missing"
+            },
+            {
+              "row": 12,
+              "value": "liam@notanemail",
+              "reason": "invalid_format"
+            },
+            {
+              "row": 13,
+              "value": null,
+              "reason": "missing"
+            },
+            {
+              "row": 16,
+              "value": null,
+              "reason": "missing"
+            },
+            {
+              "row": 19,
+              "value": "sophia@test",
+              "reason": "invalid_format"
+            }
+          ]
+        }
+      }
+    ],
+    "summary": {
+      "total_issues_found": 16,
+      "validators_passed": 1,
+      "validators_total": 3,
+      "overall_status": "failed"
+    }
+  }
+}

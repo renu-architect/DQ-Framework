@@ -1,0 +1,21 @@
+customer_id,name,email,phone,city,age
+1,Alice Johnson,alice.johnson@example.com,555-0101,New York,32
+2,Bob Smith,bob.smith@example.com,555-0102,Los Angeles,28
+3,Carol Davis,,555-0103,Chicago,45
+4,David Wilson,david.wilson@example.com,,Denver,35
+5,Eve Martinez,eve@invalid-email,555-0105,Boston,52
+6,Frank Brown,frank.brown@example.com,555-0106,Seattle,41
+7,Grace Lee,grace.lee@example.com,555-0107,,29
+8,Henry Taylor,henry.taylor@example.com,555-0108,Austin,38
+9,Alice Johnson,alice.johnson@example.com,555-0101,New York,32
+10,Iris Anderson,iris.anderson@example.com,555-0110,Miami,26
+11,Jack Wilson,,555-0111,Phoenix,invalid
+12,Karen Martin,karen.martin@example.com,555-0112,Houston,47
+13,Liam Garcia,liam@notanemail,555-0113,Philadelphia,33
+14,Maya Rodriguez,,555-0114,San Antonio,
+15,Nathan White,nathan.white@example.com,555-0115,,36
+16,Olivia Thomas,olivia.thomas@example.com,555-0116,Dallas,31
+17,Peter Jackson,,555-0117,San Jose,44
+18,Quinn Lee,quinn.lee@example.com,,Austin,27
+19,Ryan Miller,ryan_miller@example.com,555-0119,Jacksonville,39
+20,Sophia Harris,sophia@test,555-0120,Charlotte,25
