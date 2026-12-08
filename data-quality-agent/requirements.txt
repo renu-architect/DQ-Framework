@@ -1,2 +1,4 @@
 pandas==2.2.0
 streamlit==1.28.0
+PyYAML>=6.0
+# dq_framework also needs pyspark, which Databricks provides; not pinned here to avoid a local install

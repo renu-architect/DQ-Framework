@@ -1,0 +1,25 @@
+table: customers
+layer: bronze_to_silver
+
+gate:
+  max_failure_rate: 0.5
+  abort_on_breach: false
+
+rules:
+  - type: not_null
+    column: email
+  - type: regex
+    column: email
+    pattern: '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$'
+  - type: not_null
+    column: phone
+    severity: warn
+  - type: not_null
+    column: city
+    severity: warn
+  - type: range
+    column: age
+    min: 0
+    max: 120
+  - type: unique
+    columns: [name, email, phone, city, age]
